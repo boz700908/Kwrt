@@ -14,3 +14,5 @@ sed -i "s/-stock//g" target/linux/mediatek/base-files/lib/preinit/05_set_preinit
 
 sed -i "s/openwrt-mediatek-filogic/kwrt-mediatek-filogic/g" target/linux/mediatek/image/filogic.mk
 
+wget -N https://github.com/dailook/immortalwrt-mt798x-23.05/raw/refs/heads/openwrt-23.05/target/linux/generic/backport-5.4/498-mtd-spinor-Add-support-BY25Q256FS.patch -P target/linux/generic/backport-6.6/
+
